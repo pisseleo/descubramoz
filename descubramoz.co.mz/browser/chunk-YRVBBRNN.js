@@ -1,0 +1,1 @@
+import{Q as r,_ as o,c as n,ka as s}from"./chunk-MGJQYHPS.js";function w(t){t||(t=o(s));let i=new n(e=>{if(t.destroyed){e.next();return}return t.onDestroy(e.next.bind(e))});return e=>e.pipe(r(i))}export{w as a};

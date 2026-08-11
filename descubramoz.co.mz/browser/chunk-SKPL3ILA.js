@@ -1,0 +1,1 @@
+import{z as i}from"./chunk-SCOUNW5U.js";import{V as r,Z as o,za as e}from"./chunk-MGJQYHPS.js";var a=class t{constructor(c){this.platformId=c}isBrowser(){return i(this.platformId)}static \u0275fac=function(n){return new(n||t)(o(e))};static \u0275prov=r({token:t,factory:t.\u0275fac,providedIn:"root"})};export{a};
